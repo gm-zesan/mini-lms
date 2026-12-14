@@ -6,9 +6,7 @@ A simple Learning Management System (LMS) built for online educational purposes.
 
 🔗 [Visit Live Website](https://mini-lms.deshicreative.com/)  
 
-🔑 **Admin Login:**  
-- Email: `gmzesan7767@gmail.com`  
-- Password: `12345678aA`  
+Admin login details are not published here. Run `php artisan db:seed` to create the seeded admin account.
 
 ---
 
